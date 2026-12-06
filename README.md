@@ -40,9 +40,13 @@ I make releases safe to ship. For the past few years I've owned quality for a **
 
 ### 📌 Featured projects
 
-| Project | What it is |
+| Project | What it shows |
 | --- | --- |
-| [**appium-flow-builder**](https://github.com/Dendypratama17/appium-flow-builder) | Visual no-code builder that turns a clicked-together mobile flow into ready-to-run Appium (Python) tests for Android and iOS |
+| [**playwright-e2e-framework**](https://github.com/Dendypratama17/playwright-e2e-framework) | Playwright + TypeScript: page objects, fixtures, data-driven and tagged suites, known-defect tracking, CI with traces |
+| [**api-test-suite**](https://github.com/Dendypratama17/api-test-suite) | Jest + Ajv contract, CRUD, auth and validation tests, plus Postman/Newman, with 4 real API defects documented as tests |
+| [**k6-performance-tests**](https://github.com/Dendypratama17/k6-performance-tests) | k6 smoke, load, stress, spike and soak profiles with SLA thresholds and CI job summaries |
+| [**maestro-mobile-flows**](https://github.com/Dendypratama17/maestro-mobile-flows) | Android automation: Maestro flows plus a Python adb/uiautomator fallback, locale-independent |
+| [**appium-flow-builder**](https://github.com/Dendypratama17/appium-flow-builder) | Visual no-code builder that turns a clicked-together mobile flow into ready-to-run Appium (Python) tests |
 | [**dendypratama17.github.io**](https://github.com/Dendypratama17/dendypratama17.github.io) | My portfolio site with case studies on E2E, API/performance and mobile automation |
 
 ### 🎓 Certifications
